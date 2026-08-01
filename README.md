@@ -38,3 +38,6 @@ npm run build   # verify locally first
 ```
 
 No environment variables are required for Stage 1.
+
+<!-- no-op: force a fresh build so NEXT_PUBLIC_SUPABASE_URL re-inlines after
+     its Vercel env var correction (build-time inlining, not runtime read) -->
